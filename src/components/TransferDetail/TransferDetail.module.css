@@ -1,0 +1,114 @@
+.card {
+  border: 1px solid #d9e3de;
+  border-radius: 8px;
+  background: #ffffff;
+  padding: 24px;
+  box-shadow: 0 10px 28px rgb(15 30 24 / 8%);
+}
+
+.heading {
+  display: flex;
+  gap: 16px;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 22px;
+}
+
+.label {
+  margin: 0 0 4px;
+  color: #5a7169;
+  font-size: 0.86rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+
+.heading h2 {
+  margin: 0;
+  font-size: 1.7rem;
+  letter-spacing: 0;
+}
+
+.badge {
+  display: inline-flex;
+  max-width: 180px;
+  align-items: center;
+  justify-content: center;
+  border-radius: 999px;
+  background: #e9f1ee;
+  color: #24433a;
+  padding: 6px 10px;
+  font-size: 0.84rem;
+  font-weight: 700;
+  text-align: center;
+  text-transform: capitalize;
+  overflow-wrap: anywhere;
+}
+
+.summary {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 16px;
+  margin: 0;
+}
+
+.summary div {
+  min-width: 0;
+  border-top: 1px solid #edf2ef;
+  padding-top: 14px;
+}
+
+.summary dt {
+  color: #5a7169;
+  font-size: 0.86rem;
+  font-weight: 700;
+}
+
+.summary dd {
+  margin: 5px 0 0;
+  overflow-wrap: anywhere;
+}
+
+.actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 24px;
+}
+
+.cancelButton {
+  min-height: 42px;
+  border: 0;
+  border-radius: 8px;
+  background: #163d32;
+  color: #ffffff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  padding: 0 16px;
+}
+
+.cancelButton:disabled {
+  cursor: not-allowed;
+  opacity: 0.55;
+}
+
+@media (max-width: 560px) {
+  .card {
+    padding: 18px;
+  }
+
+  .heading {
+    flex-direction: column;
+  }
+
+  .summary {
+    grid-template-columns: 1fr;
+  }
+
+  .actions {
+    justify-content: stretch;
+  }
+
+  .cancelButton {
+    width: 100%;
+  }
+}
