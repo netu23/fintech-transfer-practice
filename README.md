@@ -87,6 +87,11 @@ MSW handlers live in `src/mocks/handlers.ts`.
 
 The app starts MSW automatically in development and the test server is configured in `src/setupTests.ts`.
 
+When the app runs on StackBlitz WebContainers, it uses a development-only
+`fetch` fallback instead of the MSW browser worker because project-owned service
+workers can fail in that environment. Local development and Jest tests still use
+MSW.
+
 ## Code Quality Constraints
 
 - No `any`.
